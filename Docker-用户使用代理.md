@@ -31,7 +31,7 @@ redir-port: 7892
 external-controller: '0.0.0.0:9090'
 ```
 
-你可以只映射你需要的端口，在本例中我们只映射了 **7890**（HTTP 代理端口）& **9090**（Clash 的 RESTful API）
+你可以只映射你需要的端口，在本例中我们只映射了 **7890**（HTTP 代理端口）和 **9090**（Clash 的 RESTful API）
 ![Snipaste_2020-06-25_00-29-25.png](https://i.loli.net/2020/06/25/mSkD5d3U4xHlsXw.png)
 
 ### 6. 启动容器
