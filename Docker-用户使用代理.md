@@ -1,5 +1,5 @@
 ### 1. 下载/编辑 Clash 配置文件
-一般的机场都会提供 Clash 托管配置链接，将这个链接用浏览器打开，另存为 **config.yaml**，如果机场没有提供 Clash 的配置链接，可以参考这个 [配置模板](https://github.com/Hackl0us/SS-Rule-Snippet/blob/master/LAZY_RULES/clash.yaml) 手动编辑配置文件
+一般的机场都会提供 Clash 托管配置链接，将这个链接用浏览器打开，另存为 **config.yaml**，如果机场没有提供 Clash 的配置链接，可以参考[配置模板](https://github.com/Hackl0us/SS-Rule-Snippet/blob/master/LAZY_RULES/clash.yaml)手动编辑配置文件
 
 ### 2. 上传 Clash 配置文件到 NAS
 
@@ -28,5 +28,14 @@ external-controller: '0.0.0.0:9090'
 ```
 
 你可以只映射你需要的端口，在本例中我们只映射了 **7890**（HTTP 代理端口）& **9090**（Clash 的 RESTful API）
+
+### 6. 启动容器
+
+### 7. 在 Web 端管理 Clash
+由于我们配置并映射了 Clash 的 RESTful API，因此我们可以在 Web 端对 Clash 进行管理。
+
+点击 [http://clash.razord.top](http://clash.razord.top) 打开 Clash 管理页面，初次使用需要输入 IP 与端口号
+
+### 8. 在 kikoeru 管理后台设置代理端口
 
 
