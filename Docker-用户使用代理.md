@@ -1,5 +1,5 @@
 ### 1. 下载/编辑 Clash 配置文件
-一般的机场都会提供 Clash 托管配置链接，将这个链接用浏览器打开，另存为 **config.yaml**，如果机场没有提供 Clash 的配置链接，可以参考[配置模板](https://github.com/Hackl0us/SS-Rule-Snippet/blob/master/LAZY_RULES/clash.yaml)手动编辑配置文件
+一般的机场都会提供 Clash 托管配置链接，将这个链接用浏览器打开，另存为 **config.yaml**，如果机场没有提供 Clash 的配置链接，可以参考 [配置模板](https://github.com/Hackl0us/SS-Rule-Snippet/blob/master/LAZY_RULES/clash.yaml) 手动编辑配置文件
 ![Snipaste_2020-06-24_23-35-49.png](https://i.loli.net/2020/06/25/H1Rgp7LYvckST2A.png)
 
 ### 2. 上传 Clash 配置文件到 NAS
